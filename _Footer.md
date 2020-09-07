@@ -22,3 +22,18 @@
 ## Linux_Kernel
   * 커널이란 컴퓨터의 가장 기본적인 각 장치들을 관리하고 제어하기 위한 소프트웨어 커널이다.
   * linux terminal에서 예시로, cat /boot/grub/grub.conf(커널 설정파일 내용) 를 입력했을때 kernel /boot... 라고 나오는 부분이 부팅에 사용되는 부분이다.
+## 리눅스 기본개념
+### 시스템 종료
+  * poweroff
+  * shutdown -P now 혹은 원하는 시간대 ex) 22:00
+  * halt -p
+  * init 0
+### 시스템 재부팅
+  * reboot
+  * shutdown -r now 혹은 원하는 시간대
+  * init 6
+### 시스템 로그아웃
+  * 리눅스는 다중사용자 시스템이므로 자신만 접속을 끝내는 로그아웃 과정이 필요하다. 종료와는 다름!!
+  * logout
+  * exit
+  
